@@ -4,6 +4,7 @@ import Seo from '../components/Seo.jsx';
 import Hero from '../sections/Hero.jsx';
 import About from '../sections/About.jsx';
 import Experience from '../sections/Experience.jsx';
+import Education from '../sections/Education.jsx';
 import TechStack from '../sections/TechStack.jsx';
 import Projects from '../sections/Projects.jsx';
 import Videos from '../sections/Videos.jsx';
@@ -19,6 +20,7 @@ export default function Home() {
         <Hero />
         <About />
         <Experience />
+        <Education />
         <TechStack />
         <Projects />
         <Videos />

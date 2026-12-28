@@ -126,18 +126,23 @@ export const resume = {
   education: {
     school: 'Akwa Ibom State University',
     location: 'Akwa Ibom State, Nigeria',
-    degree: 'Bachelor of Science in Computer Science',
+    degree: 'Bachelor of Science in Computer Science, First Class Honours (CGPA 4.6/5.0)',
     dates: 'September 2020 – November 2024',
   },
   leadership: [
     {
-      title: 'Google Developer Student Lead',
+      title: 'Blockchain Instructor (Volunteer), AfricInnovate',
+      dates: '2025',
+      text: 'Taught students Solidity and blockchain in live online classes, from the basics to writing and deploying smart contracts.',
+    },
+    {
+      title: 'Google Developer Student Clubs Lead, Akwa Ibom State University',
       dates: '2024 – 2025',
       text: 'Onboarded students into Google developer programs and grew campus participation through workshops and mentoring.',
     },
     {
       title: 'Director of Software, Department of Computer Science (AKSU)',
-      dates: '',
+      dates: '2024 – 2025',
       text: 'Directed software initiatives within the department, coordinating student developers and delivery of academic tech projects.',
     },
   ],
