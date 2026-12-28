@@ -6,7 +6,8 @@ const links = [
   { label: 'Email', href: `mailto:${EMAIL}` },
   { label: 'X', href: 'https://x.com/ufotgodspower8' },
   { label: 'Medium', href: 'https://medium.com/@ufotgodspower8' },
-  { label: 'Github', href: 'https://github.com/godspowerufot' },
+  { label: 'GitHub (godspowerufot)', href: 'https://github.com/godspowerufot' },
+  { label: 'GitHub (0xGp)', href: 'https://github.com/0xGp' },
 ];
 
 export default function Contact() {

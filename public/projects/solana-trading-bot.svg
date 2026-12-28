@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter Tight, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#0B0B14"/>
+  <g stroke="#1D1D2E" stroke-width="2"><path d="M0 250H1200M0 375H1200M0 500H1200M0 625H1200"/></g>
+  <g stroke-width="4">
+    <g stroke="#14F195" fill="#14F195"><path d="M120 470V640M280 400V560M360 340V500M520 330V480M600 250V410M760 260V400M840 180V330M1000 190V330M1080 110V270"/><path d="M104 510h32v90h-32zM264 440h32v80h-32zM344 370h32v90h-32zM504 360h32v80h-32zM584 290h32v80h-32zM744 290h32v70h-32zM824 210h32v80h-32zM984 220h32v70h-32zM1064 140h32v90h-32z"/></g>
+    <g stroke="#9945FF" fill="#9945FF"><path d="M200 440V600M440 350V480M680 270V410M920 200V340"/><path d="M184 480h32v70h-32zM424 380h32v60h-32zM664 300h32v70h-32zM904 230h32v70h-32z"/></g>
+  </g>
+  <text x="90" y="705" font-size="30" fill="#FFFFFF">Solana trading bot</text>
+  <text x="1110" y="705" font-size="20" fill="#8A8AA0" text-anchor="end">Illustration</text>
+</svg>

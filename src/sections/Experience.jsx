@@ -3,18 +3,47 @@ import Reveal from '../components/Reveal.jsx';
 
 const experience = [
   {
-    id: 'quirvox',
-    year: '2025 — Present',
-    role: 'Frontend Engineer',
-    company: 'Quirvox',
+    id: 'solana-trading',
+    year: '2026 — Present',
+    role: 'Software Engineer',
+    company: 'Solana trading company (confidential)',
+    track: 'Web3',
+    summary:
+      'I help build a Solana trading bot and the infrastructure behind it. The company is private, so I do not name it here.',
+    did: [
+      'Help build the infrastructure that streams live data for millions of Solana tokens and stores it on our servers.',
+      'Designed and built the website for the trading bot.',
+      'Built the trading bot in Rust, working with the senior engineers on the team.',
+      'Designed the bot’s chat screens, from token details to buying, selling and limit orders.',
+    ],
+  },
+  {
+    id: 'zug',
+    year: 'Aug 2026 — Present',
+    role: 'Technical Lead',
+    company: 'Zug',
     track: 'Web2',
     summary:
-      'Shipped multiple production applications for Quirvox — a customer-facing real estate platform, an internal admin dashboard, and the marketing site that brought users in.',
+      'Led the build of Gyara, an app where customers can hire trusted artisans to come and fix things.',
     did: [
-      'Built the company\'s real estate application end to end — property search, listing detail, and enquiry flows that turned browsing into qualified leads.',
-      'Designed and shipped the admin dashboard the team uses to monitor internal systems, giving non-engineers live visibility instead of waiting on developers.',
-      'Built the landing page that became the company\'s main acquisition channel, driving a significant lift in signups and inbound interest.',
-      'Delivered several products on one shared component system, so each new app shipped faster and stayed visually consistent across the brand.',
+      'Led the front end, the UI and the mobile applications, built with Flutter.',
+      'Built the customer and artisan apps, including booking, chat, maps and payments.',
+      'Coordinated the team so design, mobile and backend work moved together.',
+    ],
+  },
+  {
+    id: 'quorvix',
+    year: 'Jan 2025 — Aug 2026',
+    role: 'Technical Lead, Frontend',
+    company: 'Quorvix',
+    track: 'Web2',
+    summary:
+      'Led web frontend work and built the UI for the company’s main products: a real estate website and an admin dashboard.',
+    did: [
+      'Built Hoydoon, a real estate website where people can buy, rent and sell homes, with search, filters, maps and photo galleries.',
+      'Built the property listing pages and the agent pages, so visitors can view a home and contact the right person.',
+      'Built the Quorvix admin dashboard, where the team manages listings, staff and daily work in one place.',
+      'Used shared components across products, so new pages were faster to build and looked the same everywhere.',
     ],
   },
   {
@@ -60,6 +89,20 @@ const experience = [
       'Built a series of real estate websites with clean, responsive interfaces tailored to each brand.',
       'Worked closely with a Forbes-recognised backend engineer to integrate AI features into a clear, usable product.',
       'Turned design mockups into production-ready frontend applications, collaborating across cross-functional teams.',
+    ],
+  },
+  {
+    id: 'jobmingle',
+    year: '2024 — 2025',
+    role: 'Frontend Developer — Contract',
+    company: 'Jobmingle',
+    track: 'Web2',
+    summary:
+      'Built the front end of a learning and job platform used by more than 3,000 students.',
+    did: [
+      'Designed and built the front end where students take courses and find remote jobs.',
+      'Built the pages for courses and job listings, with more than 884 job posts on the platform.',
+      'Worked with the wider team, using Git to review and manage code.',
     ],
   },
   {

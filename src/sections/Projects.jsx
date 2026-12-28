@@ -6,6 +6,7 @@ import { projects } from '../data/projects.jsx';
 const tabs = [
   { id: 'web2', label: 'Web2' },
   { id: 'web3', label: 'Web3' },
+  { id: 'ml', label: 'Machine Learning' },
 ];
 
 export default function Projects() {
@@ -96,8 +97,8 @@ export default function Projects() {
                     <div className="w-full h-full grayscale transition-[filter,transform] duration-600 ease-(--ease-out-expo) group-hover:grayscale-0 group-hover:scale-[1.02]">
                       {project.cover}
                     </div>
-                    <span className="absolute top-4 left-4 text-[12px] font-medium tracking-tight bg-white border border-line text-ink rounded-full px-3 py-1.5 capitalize">
-                      {project.category}
+                    <span className="absolute top-4 left-4 text-[12px] font-medium tracking-tight bg-white border border-line text-ink rounded-full px-3 py-1.5">
+                      {tabs.find((tab) => tab.id === project.category)?.label}
                     </span>
                   </div>
                 </Link>

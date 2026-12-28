@@ -4,23 +4,27 @@ import Reveal from '../components/Reveal.jsx';
 const chapters = [
   {
     label: '01 , Who I am',
-    text: "I'm Godspower Ufot, a frontend engineer. Most of the time I ship product interfaces people actually use. I also dabble deeply in blockchain , enough to write audited smart contracts and connect them cleanly to dApps ",
+    text: "I'm Godspower Ufot, a frontend and blockchain engineer from Nigeria. I build websites, mobile apps and trading tools that people use every day.",
   },
   {
-    label: '02 , What I build',
-    text: "My work sits at the intersection of product and engineering. I build audited smart contracts that work hand in hand with dApps and clean frontend experiences. Over the past few years I've shipped AI tools, Web3 products, and internal platforms  from early prototypes through production releases.",
+    label: '02 , Where I work',
+    text: "Right now I work with a Solana trading company. I help build the infrastructure that streams live Solana token data and stores it on our servers. I also designed the website for our trading bot, and I work on the bot itself in Rust with the senior engineers.",
   },
   {
-    label: '03 , What I build',
-    text: "I've shipped real estate platforms, mentorship products, brand sites, and on-chain systems: audited contracts, presale flows, gas relayers, and the frontends that make them trustworthy. The same standards apply everywhere , readable UI, honest loading states, and engineering that holds up in production.",
+    label: '03 , What I have led',
+    text: "I was technical lead for web frontend at Quorvix until August 2026. At Zug I led the front end, UI and mobile app for Gyara, which helps people hire artisans. I have also worked with Traders Mentors Hub, iLabs, Luxgroup, Jobmingle and MDAO.",
   },
   {
-    label: '04 , Off the clock',
-    text: "Outside work I read, solve problems for fun, and play games. Reading keeps me curious. Problem solving is the same muscle I use in debugging and product decisions. Games taught me systems thinking , rules, feedback, and why small details change how something feels. That life shows up in how I build.",
+    label: '04 , What I am learning',
+    text: "I'm learning how to build trading systems, including high-frequency trading (HFT), where every millisecond counts. I build on both Solana and EVM chains. I also enjoy machine learning, and I used it to study how gas flaring affects COPD, a long-term lung disease.",
   },
   {
-    label: '05 , Why work with me',
-    text: "If you need a frontend engineer who can own UI end to end, I bring craft and calm delivery. If you need someone who also understands EVM, wallets, and contract-to-dApp handoffs, that depth is already there. Either way: clear communication, ownership, and work that speaks for itself.",
+    label: '05 , Off the clock',
+    text: "Outside work I read, solve problems for fun, and play games. Reading keeps me curious. Games taught me how small details can change how something feels, and I bring that into what I build.",
+  },
+  {
+    label: '06 , Why work with me',
+    text: "I can take a product from the first screen to the smart contract behind it. I communicate clearly, I take ownership, and I finish what I start.",
   },
 ];
 

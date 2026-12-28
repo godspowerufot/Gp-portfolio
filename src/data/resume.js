@@ -2,21 +2,23 @@ export const resumeFile = '/Godspower-Ufot-Resume.docx';
 
 export const resume = {
   name: 'GODSPOWER UFOT',
-  title: 'Frontend Engineer  |  Blockchain Engineer (EVM)',
+  title: 'Frontend Engineer  |  Blockchain Engineer (Solana & EVM)',
   contact:
    '  +234 905 838 6152  ·  +234 707 281 5425  ·  ufotgodspower8@gmail.com',
   links: [
     { label: 'X', href: 'https://x.com/ufotgodspower8' },
-    { label: 'Github', href: 'https://github.com/godspowerufot' },
+    { label: 'GitHub (godspowerufot)', href: 'https://github.com/godspowerufot' },
+    { label: 'GitHub (0xGp)', href: 'https://github.com/0xGp' },
     { label: 'Medium', href: 'https://medium.com/@ufotgodspower8' },
   ],
   summary:
-    'Frontend and EVM blockchain engineer with 3+ years shipping production Web2 and Web3 products for remote teams across Nigeria, the UK, South Africa, and China. Owns end-to-end product UI, payment and realtime systems, and audited smart-contract flows. Track record includes a mainnet partnership/presale system that onboarded 12 companies and raised $20K+ on-chain, a Monad gas-sponsorship relayer, and multi-product frontend delivery for real estate, mentorship, and brand platforms.',
+    'Frontend and blockchain engineer with 3+ years building web, mobile and Web3 products for remote teams across Nigeria, the UK, South Africa and China. Currently working on a Solana trading bot in Rust and the infrastructure that streams and stores live token data. Has worked as technical lead on web and mobile teams, and built smart contracts that onboarded 12 companies and raised $20K+ on-chain.',
   skills: [
-    'Languages & Frameworks: JavaScript, TypeScript, React.js, Next.js, Solidity, Ethers.js, Wagmi, Web3.js',
-    'Frontend & Product: Tailwind CSS, Responsive UI, Design Systems, Component Architecture, SEO, Performance Optimization',
-    'Integrations & Infra: Stripe, Paystack, WebSockets, Zoom API, YouTube API, Git/GitHub, REST APIs, Firebase',
-    'Blockchain: Smart Contracts, Token Presale, Vesting & Allocation, Gas Relayers / Paymaster Patterns, BNB Smart Chain, Monad, Wallet UX',
+    'Languages & Frameworks: JavaScript, TypeScript, Rust, Solidity, React.js, Next.js, Flutter, Ethers.js, Wagmi, Web3.js',
+    'Frontend & Product: Tailwind CSS, Responsive UI, Mobile Apps, Design Systems, Component Architecture, SEO, Performance Optimization',
+    'Integrations & Infra: Stripe, Paystack, WebSockets, Zoom API, YouTube API, Telegram Bot API, Git/GitHub, REST APIs, Firebase',
+    'Blockchain: Solana, EVM, Smart Contracts, Trading Bots, Token Presale, Vesting & Allocation, Escrow, BNB Smart Chain, Wallet UX',
+    'Machine Learning: Linear Regression',
   ],
   softSkills: [
     'Team communication and cross-functional collaboration',
@@ -28,15 +30,38 @@ export const resume = {
   ],
   experience: [
     {
-      company: 'Quirvox',
+      company: 'Solana trading company (confidential)',
       location: 'Remote',
-      role: 'Frontend Engineer',
-      dates: 'January 2025 – Present',
+      role: 'Software Engineer',
+      dates: '2026 – Present',
       bullets: [
-        'Shipped multiple production applications including a customer-facing real estate platform, an internal admin dashboard, and the marketing site that became a primary acquisition channel.',
-        'Built property search, listing detail, and enquiry flows that convert browsing traffic into qualified leads for the business.',
-        'Designed and shipped the admin dashboard the team uses to monitor internal systems, giving non-engineers live visibility without waiting on developers.',
-        'Delivered products on a shared component system so new apps shipped faster and stayed visually consistent across the brand.',
+        'Help build the infrastructure that streams live data for millions of Solana tokens and stores it on our servers.',
+        'Built a Solana trading bot in Rust, working with the senior engineers on the team.',
+        'Designed and built the product website and the bot’s chat trading screens.',
+      ],
+    },
+    {
+      company: 'Zug',
+      location: 'Nigeria',
+      role: 'Technical Lead',
+      dates: 'August 2026 – Present',
+      bullets: [
+        'Led the front end, UI and Flutter mobile apps for Gyara, which connects customers with trusted artisans.',
+        'Built booking, chat, maps and payment flows for the customer and artisan apps.',
+        'Coordinated the team across design, mobile and backend work.',
+      ],
+    },
+    {
+      company: 'Quorvix',
+      location: 'Remote',
+      role: 'Technical Lead, Frontend',
+      dates: 'January 2025 – August 2026',
+      bullets: [
+        'Led web frontend work and built the UI for the company’s main products.',
+        'Built Hoydoon, a real estate website where people can buy, rent and sell homes, with search, filters, maps and photo galleries.',
+        'Built the property listing and agent pages, so visitors can view a home and contact the right person.',
+        'Built the Quorvix admin dashboard, where the team manages listings, staff and daily work in one place.',
+        'Used shared components across products to build faster and keep the design consistent.',
       ],
     },
     {
@@ -52,6 +77,17 @@ export const resume = {
       ],
     },
     {
+      company: 'iLabs',
+      location: 'Remote',
+      role: 'Frontend Engineer',
+      dates: '2025 – 2026',
+      bullets: [
+        'Built the iLabs website, with program pages and a payment flow for student enrollment.',
+        'Built Faith Point AI, a faith-based app with more than 444 active users.',
+        'Coordinated frontend developers and reviewed code across client projects.',
+      ],
+    },
+    {
       company: 'Luxgroup',
       location: 'Remote, United Kingdom (Contract)',
       role: 'Frontend Developer',
@@ -61,6 +97,17 @@ export const resume = {
         'Built a series of real estate brand websites with clean, responsive interfaces tailored to each brand.',
         'Partnered with a Forbes-recognised backend engineer to integrate AI features into a clear, usable product experience.',
         'Transformed design mockups into production-ready frontend applications while collaborating with cross-functional teams.',
+      ],
+    },
+    {
+      company: 'Jobmingle',
+      location: 'Remote (Contract)',
+      role: 'Frontend Developer',
+      dates: '2024 – 2025',
+      bullets: [
+        'Designed and built the front end of a learning and job platform used by more than 3,000 students.',
+        'Built the course and job listing pages, supporting more than 884 job posts.',
+        'Worked with the wider team, using Git to review and manage code.',
       ],
     },
     {
@@ -95,8 +142,10 @@ export const resume = {
     },
   ],
   projects: [
-    'SparkGas (Monad): Gas sponsorship relayer / paymaster-style claim system enabling zero-MON wallets to claim sponsored gas.',
-    'Zama Creators Recognition: Privacy-first creator recognition dApp with encrypted VIP identity and NFT badge minting; won ecosystem airdrop and ~$2K at token listing.',
-    'Hoydoon: Property platform with debounced search/filters, admin dashboard, map integration, gallery modal, and support agent chat.',
+    'Solana Trading Bot: Private client work. A chat-based trading bot built with Rust, with live token data streaming.',
+    'MELO Off-Ramp: Cash out USDC to a Nigerian bank account, with an escrow smart contract live on Arc mainnet. melo.usevince.xyz',
+    'VolPay: Task board that pays event volunteers and DAO contributors on-chain, using ENS names. volpay-one.vercel.app',
+    'Gyara: Flutter apps that let customers hire trusted artisans for home repairs. gyara.app',
+    'Gas Flaring and COPD: Built the linear regression model for a study on gas flaring and COPD in the Niger Delta, published by Ekong and Ekong (2026) in the International Journal of Engineering and Artificial Intelligence.',
   ],
 };

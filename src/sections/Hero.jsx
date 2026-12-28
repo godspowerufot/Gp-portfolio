@@ -86,7 +86,7 @@ export default function Hero() {
             </Reveal>
             <Reveal delay={160}>
               <p className="mt-5 text-base text-muted max-w-[42ch] leading-relaxed">
-                I design and build modern digital products, Web3/web2 applications and AI-powered experiences.
+                I build web and mobile apps, smart contracts, and trading tools on Solana and EVM chains.
               </p>
             </Reveal>
             <Reveal delay={240}>

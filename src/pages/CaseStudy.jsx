@@ -121,6 +121,16 @@ export default function CaseStudy() {
                   Github
                 </a>
               ) : null}
+              {project.paperUrl ? (
+                <a
+                  href={project.paperUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center text-[15px] font-medium px-7 py-3.5 rounded-full bg-black text-white hover:opacity-75 transition-opacity duration-250"
+                >
+                  Read the paper
+                </a>
+              ) : null}
               {project.contractUrl ? (
                 <a
                   href={project.contractUrl}

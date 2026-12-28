@@ -71,6 +71,55 @@ export const projects = [
     ],
   },
   {
+    slug: 'gyara',
+    name: 'Gyara',
+    category: 'web2',
+    description:
+      'A mobile app that connects customers with trusted artisans. Customers book someone to come and fix things at home; artisans get jobs and get paid.',
+    tags: ['Flutter', 'Dart', 'Riverpod', 'Paystack'],
+    cover: <Cover src="/projects/gyara.jpg" alt="Gyara website: verified electricians, plumbers and artisans near you" />,
+    liveUrl: 'https://gyara.app/',
+    githubUrl: '',
+    meta: {
+      role: 'Technical Lead (Zug)',
+      duration: 'Product build',
+      year: '2026',
+      stack: 'Flutter · Riverpod · Firebase · Django · Paystack',
+    },
+    sections: [
+      {
+        title: 'Overview',
+        text: [
+          'Finding a good electrician, plumber or AC technician often means asking around and hoping for the best. Gyara makes it simple: open the app, pick a service, and book a verified artisan near you.',
+          'There are two apps: one for customers and one for artisans. I led the work at Zug, covering the front end, the UI and the mobile apps. The website is taking early sign-ups ahead of launch.',
+        ],
+      },
+      {
+        title: 'What I built',
+        list: [
+          'Customer app: choose a service, book an artisan, and follow the job from start to finish',
+          'Artisan app: receive jobs, get directions, send photos of finished work, and track earnings',
+          'Payments that hold the customer’s money until the job is confirmed, then release it to the artisan',
+          'Identity checks for artisans when they register',
+          'In-app chat, maps, live job status and push notifications',
+        ],
+      },
+      {
+        title: 'Challenges',
+        text: [
+          'Trust was the main problem. A customer does not want to pay before the work is done, and an artisan does not want to work without knowing the money is there. Holding the payment until the job is confirmed protects both sides.',
+          'As technical lead I also coordinated the team, so the customer app, the artisan app and the backend moved forward together.',
+        ],
+      },
+      {
+        title: 'Outcome',
+        text: [
+          'Both apps reached test releases on iOS. Customers can book and pay in one place, and artisans can manage their jobs and earnings from their phone.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'ilabs',
     name: 'iLabs',
     category: 'web2',
@@ -144,95 +193,143 @@ export const projects = [
     ],
   },
   {
-    slug: 'hoydoon',
-    name: 'Hoydoon',
-    category: 'web2',
-    description:
-      'A modern property platform for buyers, renters, investors, agents, and homeowners, with fast search and clear listing flows.',
-    tags: ['React', 'TypeScript', 'Maps', 'SEO'],
-    cover: <Cover src="/projects/hoydoon.jpg" alt="Hoydoon real estate platform" />,
-    liveUrl: '',
-    githubUrl: '',
-    meta: { role: 'Frontend Engineer', duration: 'Product build', year: '2025', stack: 'React · TypeScript · Tailwind' },
-    sections: [
-      {
-        title: 'Overview',
-        text: [
-          'Hoydoon is a modern property platform for everyone in real estate: first-time buyers and renters, investors, agents, and homeowners. The goal is to make finding and listing property approachable, whatever your experience level.',
-        ],
-      },
-      {
-        title: 'What I built',
-        text: [
-          'I owned the core product surfaces that make search, browsing, and operations work together.',
-        ],
-        list: [
-          'Property search algorithm with a strong filter system and debounce for fast, responsive results',
-          'Hoydoon admin dashboard for monitoring platform activity',
-          'Listing pages for houses, including map integration',
-          'Clean gallery modal for viewing property photos',
-          'Support agent chat so users can talk to an agent when they hit an issue',
-        ],
-      },
-      {
-        title: 'Challenges',
-        text: [
-          'iOS memory pressure was a real constraint. Large galleries and map views made pages feel heavy, so I focused on making the experience faster and lighter without cutting features users needed.',
-          'SEO and performance for the marketing and listing pages also needed work. Page breaks and unstable layouts showed up under real content. I fixed them by reading documentation, pairing with the team, and staying in close communication with my lead until each break was resolved.',
-        ],
-      },
-      {
-        title: 'Outcome',
-        text: [
-          'Users can search, filter, and explore homes quickly in one place, with maps, galleries, and agent chat available without leaving the flow. Admins get visibility into activity, and the frontend is more stable on mobile with better performance and SEO foundations.',
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'sparkgas',
-    name: 'Sparkgas',
+    slug: 'solana-trading-bot',
+    name: 'Solana Trading Bot',
     category: 'web3',
     description:
-      'A Monad gas relayer that lets new wallets claim gas for free. Sponsors fund the vault; users sign once and transact without holding MON.',
-    tags: ['Solidity', 'Monad', 'Ethers.js', 'Relayer'],
-    cover: <Cover src="/projects/sparkgas.jpg" alt="Sparkgas gas claim app on Monad" />,
-    liveUrl: 'https://sparkgas-sigma.vercel.app/',
-    githubUrl: 'https://github.com/godspowerufot/spark-hackathon',
-    contractUrl: 'https://testnet.monadvision.com/address/0x2Bb64B2EfAFE10691BAcaa7E7915075705E9E4f2',
+      'A fast trading bot for Solana that works inside a chat app. Users look up a token, see its details, and buy or sell without leaving the chat.',
+    tags: ['Rust', 'Solana', 'Data Streaming', 'TypeScript'],
+    cover: <Cover src="/projects/solana-trading-bot.svg" alt="Illustration of a rising candlestick chart" />,
+    liveUrl: '',
+    githubUrl: '',
     meta: {
-      role: 'Blockchain Engineer',
-      duration: 'Hackathon build',
-      year: '2025',
-      stack: 'Solidity · Monad · Ethers.js · React',
+      role: 'Software Engineer',
+      duration: 'Ongoing',
+      year: '2026',
+      stack: 'Rust · Solana · TypeScript',
     },
     sections: [
       {
         title: 'Overview',
         text: [
-          'Sparkgas solves a real onboarding problem on Monad: new wallets cannot transact without MON for gas. Sparkgas works like a paymaster. Sponsors fund a treasury vault, and eligible wallets claim free gas once by signing a message, no balance required.',
-          'Built for the Monad hackathon, the product ships a clear claim flow, sponsor onboarding, and on-chain guardrails so gas distribution stays safe and auditable.',
+          'This is private client work, so I do not name the company or the product here. I can talk about my role and the engineering behind it.',
+          'The product lets people trade Solana tokens from a chat. I work on it with a team of senior engineers.',
         ],
       },
       {
         title: 'What I built',
         list: [
-          'Smart contract vault with one claim per wallet, pausable treasury, and event-audited flows',
-          'Gas relayer that sponsors transactions so users can interact on Monad without paying gas upfront',
-          'Claim UI: connect wallet, sign the free claim message, and receive gas in one flow',
-          'Sponsor path for funding the vault and supporting new users on the network',
+          'The website and visual design of the product',
+          'The bot’s screens and flows: token details, buying and selling, limit orders, take-profit and stop-loss, and wallets',
+          'Work on the trading bot in Rust together with the senior engineers',
+          'Help on the infrastructure that streams live Solana token data and stores it on our servers',
+        ],
+      },
+      {
+        title: 'How it works',
+        text: [
+          'Solana moves fast, so the system is built around speed. Token activity is streamed from the network as it happens, decoded, and stored. When a user asks about a token, the data is already there and the bot can answer quickly.',
+          'Rust is a good fit here because it is fast, uses little memory, and catches many mistakes before the code runs. That matters when real money is involved.',
         ],
       },
       {
         title: 'Challenges',
         text: [
-          'The hard part was making sponsorship feel simple while keeping abuse out. One claim per wallet, pause controls, and clear wallet states (pending, signed, confirmed) kept the relayer trustworthy under real hackathon usage.',
+          'The hard part of the interface was fitting a full trading screen into a chat message. Every button and line had to earn its place, and a user should always know if a trade is pending, done or failed.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'melo-off-ramp',
+    name: 'MELO Off-Ramp',
+    category: 'web3',
+    description:
+      'Turn USDC into naira in your bank account. The USDC stays in a smart contract and is only released after the bank payout is confirmed.',
+    tags: ['Solidity', 'USDC', 'Next.js', 'Arc'],
+    cover: <Cover src="/projects/melo.jpg" alt="MELO app: send USDC, your bank gets naira" />,
+    liveUrl: 'https://melo.usevince.xyz/',
+    githubUrl: 'https://github.com/0xGp/off-ramp',
+    contractUrl: 'https://explorer.arc.io/address/0x52e991BeAbEB2DBF9D7090Dcba8AC943D6Ce1A30',
+    meta: {
+      role: 'Full-Stack Blockchain Engineer',
+      duration: 'Product build',
+      year: '2026',
+      stack: 'Solidity · Arc · Next.js · Fastify · Postgres · Privy',
+    },
+    sections: [
+      {
+        title: 'Overview',
+        text: [
+          'Many Nigerians now get paid in USDC. Receiving it is easy, but turning it into naira often means trusting a stranger to send the money. MELO replaces that stranger with a smart contract.',
+        ],
+      },
+      {
+        title: 'What I built',
+        list: [
+          'An escrow smart contract on Arc mainnet that holds the USDC until the payout is confirmed',
+          'Google sign-in that creates a wallet for the user, with no seed phrase to write down',
+          'A cash-out flow: add a bank account, lock a rate, send USDC, and track the payout',
+          'A backend that creates the payout order, checks its status, and tells the contract to release or refund',
+        ],
+      },
+      {
+        title: 'Challenges',
+        text: [
+          'An off-ramp has two sides that do not know about each other: the blockchain and the bank. If the bank payout fails, the user must get their USDC back. The contract handles this with a refund, and after a deadline the refund can be made without needing MELO at all.',
         ],
       },
       {
         title: 'Outcome',
         text: [
-          'Sparkgas gives Monad newcomers a frictionless first transaction. Sponsors fund onboarding at scale, and users get gas without needing MON in the wallet first. A practical paymaster pattern on a live L2.',
+          'MELO is live on Arc mainnet. Every deposit, release and refund can be checked on the public explorer.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'volpay',
+    name: 'VolPay',
+    category: 'web3',
+    description:
+      'A task board that pays event volunteers and DAO contributors. Organisers list tasks, workers send proof, and payment goes out on-chain.',
+    tags: ['Next.js', 'TypeScript', 'ENS', 'Sepolia'],
+    cover: <Cover src="/projects/volpay.jpg" alt="VolPay organiser task board" />,
+    liveUrl: 'https://volpay-one.vercel.app/',
+    githubUrl: 'https://github.com/0xGp/volpay',
+    meta: {
+      role: 'Full-Stack Blockchain Engineer',
+      duration: 'Hackathon build',
+      year: '2026',
+      stack: 'Next.js · TypeScript · Postgres · ENS · Bloxchain',
+    },
+    sections: [
+      {
+        title: 'Overview',
+        text: [
+          'Volunteers and open-source contributors often finish the work and then wait a long time to be paid. VolPay puts the task, the proof and the payment in one place.',
+        ],
+      },
+      {
+        title: 'What I built',
+        list: [
+          'A task board where organisers list work with a reward and skill tags',
+          'A worker side for claiming tasks and sending proof of work',
+          'ENS names for workers, so payments go to a readable name instead of a long address',
+          'GitHub checks that confirm the work before a payout is requested',
+          'Payouts through an account with on-chain rules, so the AI agent can ask for a payment but never holds the money',
+        ],
+      },
+      {
+        title: 'Challenges',
+        text: [
+          'The main question was how much to trust an AI agent with money. The answer was: very little. The agent can only make a request. Code checks the facts, and the on-chain account decides if the payment is allowed.',
+        ],
+      },
+      {
+        title: 'Outcome',
+        text: [
+          'A working demo on the Sepolia test network that covers the full path: list a task, claim it, prove it, and request the payout.',
         ],
       },
     ],
@@ -289,47 +386,61 @@ export const projects = [
     ],
   },
   {
-    slug: 'zama-recognition',
-    name: 'Zama Creators Recognition',
-    category: 'web3',
+    slug: 'gas-flare-copd',
+    name: 'Gas Flaring and COPD',
+    category: 'ml',
     description:
-      'Privacy-first creator recognition on Zama. VIPs nominate creators anonymously; creators register and mint NFT badges. Won an airdrop and ~$2k at token listing.',
-    tags: ['Solidity', 'Zama', 'NFT', 'Privacy'],
-    cover: <Cover src="/projects/zama-recognition.jpg" alt="Zama Creators Recognition System dApp" />,
-    liveUrl: 'https://zamarecognized-3lvt.vercel.app/',
+      'A linear regression model that studies the link between gas flaring and COPD, a long-term lung disease, in the Niger Delta. The study was published in 2026.',
+    tags: ['Machine Learning', 'Linear Regression', 'Health Data'],
+    cover: <Cover src="/projects/gas-flare-copd.svg" alt="Gas flaring and COPD model results: R squared 0.25, p-value 0.14, mean absolute error 72.25 cases" />,
+    liveUrl: '',
     githubUrl: '',
+    paperUrl: 'https://www.researchgate.net/publication/418486838',
     meta: {
-      role: 'Blockchain Engineer',
-      duration: 'Hackathon / grant build',
-      year: '2025',
-      stack: 'Solidity · Zama FHE · React · Ethers.js',
+      role: 'Model Developer',
+      duration: 'Research project',
+      year: '2026',
+      stack: 'Machine Learning · Linear Regression (OLS)',
     },
     sections: [
       {
         title: 'Overview',
         text: [
-          'Zama Creators Recognition is a privacy-focused "Creators of the Month" system on Zama. VIPs reward creators with encrypted identities. Creators register, receive recognition, and mint NFT badges. The product combines FHE privacy with a full dApp dashboard.',
+          'Gas flaring is the burning of extra gas at oil sites. It is common in the Niger Delta, close to where many people live. This project asks a simple question: when gas flaring goes up, do COPD cases go up too?',
+          'COPD means chronic obstructive pulmonary disease. It is a long-term illness that narrows the airways and damages the lungs, so breathing gets harder over time.',
+          'I contributed to the model and built it. The study was written by Anietie Ekong and Blessing Ekong of Akwa Ibom State University, and published in the International Journal of Engineering and Artificial Intelligence, Vol 7 No 3 (2026).',
         ],
       },
       {
-        title: 'What I built',
+        title: 'How flaring can affect the lungs',
         list: [
-          'Smart contracts for VIP nominations, creator registration, and NFT badge minting',
-          'dApp dashboard: VIP access flow, creator profile, and recognition history',
-          'Encrypted VIP identity so nominators stay private while votes stay on-chain',
-          'One nomination per week limit and wallet-gated flows for VIPs and creators',
+          'Flares release soot, fine particles and harmful gases into the air',
+          'People living nearby breathe these in, often for many years',
+          'The particles irritate the airways and cause swelling in the lungs',
+          'Over a long time, this can raise the risk of COPD or make it worse',
         ],
       },
       {
-        title: 'Challenges',
-        text: [
-          'Balancing privacy with verifiable recognition was the core constraint. VIP identity had to stay encrypted while the system still enforced nomination limits and minted badges creators could show publicly. The contract and frontend had to agree on state at every step.',
+        title: 'How the model works',
+        list: [
+          'Input: yearly gas flare volume, taken from World Bank data',
+          'Output: COPD cases recorded at health facilities near flare sites in the Niger Delta',
+          'Period: 2016 to 2025. Earlier years were left out because the records were not complete',
+          'Method: linear regression with ordinary least squares, and an 80:20 split for training and testing',
         ],
       },
       {
-        title: 'Outcome',
+        title: 'What we found',
         text: [
-          'The project won a Zama ecosystem airdrop and generated roughly $2,000 at token listing. It proved a real use case for privacy-preserving social recognition: vote for your best creator, mint the proof, and keep VIP identity private.',
+          'In most of the years studied, gas flaring and COPD cases rose and fell together. But the link was weak. Gas flaring explained about 25% of the change in COPD cases (R² of 0.25), and the result was not statistically significant (p-value of 0.14).',
+          'On average, the model was off by about 72 cases (MAE of 72.25). This tells us that gas flaring is not the only cause to look at.',
+        ],
+      },
+      {
+        title: 'What I learned',
+        text: [
+          'Ten years of yearly data is a small dataset. People who smoke were left out of the data, but work conditions and other air pollution also affect the lungs, and the data did not fully cover them. A stronger study would add these factors and collect data directly from the communities.',
+          'It also taught me to report what the data says, even when the answer is not a simple yes.',
         ],
       },
     ],

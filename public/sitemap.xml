@@ -21,22 +21,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://godspowerufot.com/project/hoydoon</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://godspowerufot.com/project/sparkgas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://godspowerufot.com/project/mdao</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://godspowerufot.com/project/zama-recognition</loc>
+    <loc>https://godspowerufot.com/project/gyara</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://godspowerufot.com/project/solana-trading-bot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://godspowerufot.com/project/melo-off-ramp</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://godspowerufot.com/project/volpay</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://godspowerufot.com/project/gas-flare-copd</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

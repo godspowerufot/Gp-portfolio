@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="Inter Tight, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="750" fill="#F7F7F5"/>
+  <text x="90" y="290" font-size="76" font-weight="500" fill="#0A0A0A" letter-spacing="-2">Gas flaring and COPD</text>
+  <text x="90" y="345" font-size="32" fill="#6B6B6B">Linear regression, Niger Delta, 2016 to 2025</text>
+  <path d="M90 430H1110" stroke="#0A0A0A" stroke-width="2"/>
+  <g font-size="72" font-weight="500" fill="#0A0A0A"><text x="90" y="540">0.25</text><text x="470" y="540">0.14</text><text x="850" y="540">72.25</text></g>
+  <g font-size="26" fill="#6B6B6B"><text x="90" y="590">R²</text><text x="470" y="590">p-value</text><text x="850" y="590">MAE (COPD cases)</text></g>
+</svg>

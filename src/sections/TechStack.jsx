@@ -2,8 +2,9 @@ import Reveal from '../components/Reveal.jsx';
 
 const stack = [
   'Next.js', 'React', 'TypeScript', 'Tailwind',
-  'Framer Motion', 'Node.js', 'Supabase', 
-  'Solidity', 'Ethers.js', 'Vercel', 'GitHub',
+  'Framer Motion', 'Node.js', 'Supabase', 'Flutter',
+  'Rust', 'Solana', 'Solidity', 'Ethers.js',
+  'Machine Learning', 'Vercel', 'GitHub',
 ];
 
 export default function TechStack() {
